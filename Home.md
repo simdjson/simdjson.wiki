@@ -1,6 +1,6 @@
 The simdjson library is available
 
-* from msys2
+* from [MSYS2|(MSYS2)
 * from the conan package manager
 * from vpckg
 
