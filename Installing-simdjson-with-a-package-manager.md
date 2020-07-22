@@ -1,8 +1,8 @@
 The simdjson library is available
 
-* from [MSYS2](https://github.com/simdjson/simdjson/wiki/MSYS2)
-* from the [conan package manager](https://github.com/simdjson/simdjson/wiki/conan)
-* from [vcpkg](https://github.com/simdjson/simdjson/wiki/vcpkg) 
-* from [brew](https://github.com/simdjson/simdjson/wiki/brew)
+* from [MSYS2](https://github.com/simdjson/simdjson/wiki/MSYS2) (windows)
+* from the [conan package manager](https://github.com/simdjson/simdjson/wiki/conan) (multiplatform)
+* from [vcpkg](https://github.com/simdjson/simdjson/wiki/vcpkg) (multiplatform)
+* from [brew](https://github.com/simdjson/simdjson/wiki/brew) (macos and Linux)
 * from the [apt package manager](https://github.com/simdjson/simdjson/wiki/Linux-(debian-based)) (debian-based Linux systems)
-
+* from the FreeBSD package manager
