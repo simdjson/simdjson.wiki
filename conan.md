@@ -2,6 +2,6 @@ The simdjson library is available as a conan package. You may use it as a depend
 
 
 ```
-echo -e "[requires]\nsimdjson/0.4.7" > conanfile.txt`
+echo -e "[requires]\nsimdjson/0.4.7" > conanfile.txt
 conan install .
 ```
