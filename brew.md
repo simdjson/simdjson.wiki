@@ -5,4 +5,4 @@ brew install simdjson
 ```
 
 
-Both home brew (macos) and linux brew are supported.
+Both home brew (macOS) and linux brew are supported.
