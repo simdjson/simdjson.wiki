@@ -19,11 +19,6 @@ On Windows (64-bit):
 
 will build and install `simdjson` as a shared library.
 
-```
-.\vcpkg.exe install simdjson:x64-windows-static
-```
-
-will build and install `simdjson` as a static library.
 
 These commands will also print out instructions on how to use the library from MSBuild or CMake-based projects.
 
