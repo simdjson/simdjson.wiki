@@ -10,3 +10,6 @@ To search for the available packages...
 apt-get update
 apt-cache search simdjson
 ```
+
+
+You can find more information at https://tracker.debian.org/pkg/simdjson
