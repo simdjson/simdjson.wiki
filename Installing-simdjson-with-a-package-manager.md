@@ -6,3 +6,6 @@ The simdjson library is available
 * from [brew](https://github.com/simdjson/simdjson/wiki/brew) (macOS and Linux)
 * from the [apt package manager](https://github.com/simdjson/simdjson/wiki/Linux-(debian-based)) (debian-based Linux systems)
 * from the [FreeBSD package manager](https://github.com/simdjson/simdjson/wiki/FreeBSD) (FreeBSD)
+
+
+The following Linux distributions provide simdjson packages: Alpine, RedHat, Rocky Linux, Debian, Fedora, and Ubuntu.
