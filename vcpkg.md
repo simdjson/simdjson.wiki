@@ -27,3 +27,5 @@ https://github.com/simdjson/simdjson-vcpkg
 
 If you find the version of `simdjson` shipped with `vcpkg` is out-of-date, feel free to report it to
 `vcpkg` community either by submitting an issue or by creating a PR.
+
+Be aware that GCC under Windows is buggy. We discourage the use of GCC under Windows.
