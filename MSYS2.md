@@ -36,3 +36,5 @@ g++ -o test test.cpp -lsimdjson
 
 ./test twitter.json
 ```
+
+Be aware that GCC under Windows is buggy. We discourage the use of GCC under Windows.
